@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giftcard Enterprises</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f5f5f5;color:#222}
+header{background:#172554;color:white;text-align:center;padding:28px 12px}
+header h1{margin:0;font-size:28px}
+header p{margin-bottom:0}
+.hero{text-align:center;padding:35px 15px;background:#e0e7ff}
+.hero h2{color:#172554}
+.container{padding:20px;max-width:850px;margin:auto}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.card{background:white;padding:20px 10px;text-align:center;border-radius:12px;box-shadow:0 2px 8px #ddd}
+.card h3{font-size:17px}
+button{background:#16a34a;color:white;border:0;border-radius:7px;padding:12px 16px;font-weight:bold}
+.contact{text-align:center;padding:25px;background:#172554;color:white;margin-top:25px}
+a{color:white;text-decoration:none}
+footer{text-align:center;padding:15px;background:#111827;color:white}
+</style>
+</head>
+<body>
+<header>
+<h1>🎁 Giftcard Enterprises</h1>
+<p>Your Trusted Gift Card Store</p>
+</header>
+<section class="hero">
+<h2>Buy Gift Cards Easily!</h2>
+<p>Choose your favourite gift card and order directly on WhatsApp.</p>
+</section>
+<div class="container">
+<h2 style="text-align:center">Our Gift Cards</h2>
+<div class="products">
+<div class="card"><h3>Amazon Gift Card</h3><button onclick="order('Amazon Gift Card')">Order Now</button></div>
+<div class="card"><h3>Flipkart Gift Card</h3><button onclick="order('Flipkart Gift Card')">Order Now</button></div>
+<div class="card"><h3>Google Play Gift Card</h3><button onclick="order('Google Play Gift Card')">Order Now</button></div>
+<div class="card"><h3>Apple Gift Card</h3><button onclick="order('Apple Gift Card')">Order Now</button></div>
+<div class="card"><h3>Myntra Gift Card</h3><button onclick="order('Myntra Gift Card')">Order Now</button></div>
+<div class="card"><h3>Lifestyle Online</h3><button onclick="order('Lifestyle Online Gift Card')">Order Now</button></div>
+<div class="card"><h3>Lifestyle Offline</h3><button onclick="order('Lifestyle Offline Gift Card')">Order Now</button></div>
+</div>
+</div>
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Order your gift card through WhatsApp</p>
+<p>WhatsApp: 8828007412</p>
+<button onclick="order('General Enquiry')">Chat on WhatsApp</button>
+</section>
+<footer>© 2026 Giftcard Enterprises. All Rights Reserved.</footer>
+<script>
+function order(product){
+let msg="Hello Giftcard Enterprises, I want to order: "+product;
+window.open("https://wa.me/918828007412?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body>
+</html>
